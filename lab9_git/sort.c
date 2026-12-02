@@ -11,3 +11,8 @@ void bubbleSort(int a[], int n) {
 }
 // Это комментарий, добавленный на шаге 9
 // А это второй комментарий, шаг 13
+int main() {
+    int a[] = {4, 0};
+    bubbleSort(a, 3);
+    return 0;
+}
